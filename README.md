@@ -1,0 +1,11 @@
+# Tabuada em Fuga V1
+
+## Publicação
+1. Extraia o ZIP e envie package.json, server.js, render.yaml e a pasta public para a raiz de um repositório GitHub.
+2. No Render, crie um Web Service ligado ao repositório, ambiente Node, build `npm install`, start `npm start`. Ou use Blueprint com render.yaml.
+3. Abra o endereço HTTPS do serviço, crie uma sala no computador da TV e compartilhe o endereço e código com os alunos.
+
+## Local
+Node.js 18+; execute npm install e npm start; abra http://localhost:3000.
+
+5–40 jogadores. Rodadas de 180 segundos. Eliminação configurável (10–50%, arredondada para cima, preservando um finalista). Ranking por acertos, menos erros, instante do último acerto e nome. Eliminados podem treinar. Salas em memória: reiniciar servidor ou desconectar moderador encerra a sala. Não há reconexão à mesma identidade nesta versão. Use apelidos. Sprites desenhados proceduralmente em Canvas, sem arquivos de imagem externos. Sem áudio nesta versão.
