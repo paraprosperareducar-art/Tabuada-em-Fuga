@@ -1,16 +1,9 @@
-# Tabuada em Fuga V1
+# Missão Abissal V1
+Node.js 18+; sem dependências externas. Execute `npm start` e abra http://localhost:3000.
+## Railway
+Extraia o ZIP e envie todos os arquivos da raiz ao GitHub, incluindo railway.json e a pasta public. No Railway, crie um projeto com Deploy from GitHub repo e selecione o repositório. O arquivo railway.json configura o início e a verificação de saúde. Em Settings > Networking > Public Networking, gere um domínio público. Compartilhe a URL com os alunos. Não defina PORT manualmente: o Railway fornece a variável. Mantenha uma única réplica, pois as salas ficam na memória e desaparecem em reinícios. Não é necessário banco de dados.
+## Jogo
+Moderador cria sala e escolhe 1–4 equipes. 5–40 jogadores, mínimo de três por equipe para as funções de comando; para haver soldados em todas, use quatro ou mais por equipe. Cada aluno abre a URL e entra com nome e código. O moderador inicia. Oito fases, 120 segundos de tarefas e 90 de matemática, avanço automático. Pontuação média por equipe. Revanche mantém conexões. Perguntas geradas proceduralmente. Os minigames desta versão são desafios de seleção, não simulações físicas. Não há eliminação. Use nomes fictícios ou apelidos. Não há persistência de salas.
 
-## Publicação
-1. Extraia o ZIP e envie package.json, server.js, render.yaml e a pasta public para a raiz de um repositório GitHub.
-2. No Render, crie um Web Service ligado ao repositório, ambiente Node, build `npm install`, start `npm start`. Ou use Blueprint com render.yaml.
-3. Abra o endereço HTTPS do serviço, crie uma sala no computador da TV e compartilhe o endereço e código com os alunos.
-
-## Local
-Node.js 18+; execute npm install e npm start; abra http://localhost:3000.
-
-5–40 jogadores. Rodadas de 180 segundos. Eliminação configurável (10–50%, arredondada para cima, preservando um finalista). Ranking por acertos, menos erros, instante do último acerto e nome. Eliminados podem treinar. Salas em memória: reiniciar servidor ou desconectar moderador encerra a sala. Não há reconexão à mesma identidade nesta versão. Use apelidos. Sprites desenhados proceduralmente em Canvas, sem arquivos de imagem externos. Sem áudio nesta versão.
-
-## V3
-Arte vetorial 2D original em Canvas: personagens articulados, expressões, acessórios, monstros coloridos e cenários com paralaxe. Mesma configuração de hospedagem da V1.
-
-V4: remoção pelo moderador, duração de 30–600 segundos entre rodadas, novas opções de avatar e corrida articulada.
+## V2
+Visual oceânico renovado. O moderador pode remover jogadores no lobby ou durante a partida. O jogador retorna à entrada com código preenchido e pode corrigir o nome; durante a partida preserva função, equipe e pontos.
