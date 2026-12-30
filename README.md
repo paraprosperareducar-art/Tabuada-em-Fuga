@@ -12,3 +12,5 @@ Node.js 18+; execute npm install e npm start; abra http://localhost:3000.
 
 ## V3
 Arte vetorial 2D original em Canvas: personagens articulados, expressões, acessórios, monstros coloridos e cenários com paralaxe. Mesma configuração de hospedagem da V1.
+
+V4: remoção pelo moderador, duração de 30–600 segundos entre rodadas, novas opções de avatar e corrida articulada.
