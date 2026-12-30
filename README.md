@@ -10,5 +10,5 @@ Node.js 18+; execute npm install e npm start; abra http://localhost:3000.
 
 5–40 jogadores. Rodadas de 180 segundos. Eliminação configurável (10–50%, arredondada para cima, preservando um finalista). Ranking por acertos, menos erros, instante do último acerto e nome. Eliminados podem treinar. Salas em memória: reiniciar servidor ou desconectar moderador encerra a sala. Não há reconexão à mesma identidade nesta versão. Use apelidos. Sprites desenhados proceduralmente em Canvas, sem arquivos de imagem externos. Sem áudio nesta versão.
 
-## V2
+## V3
 Arte vetorial 2D original em Canvas: personagens articulados, expressões, acessórios, monstros coloridos e cenários com paralaxe. Mesma configuração de hospedagem da V1.
